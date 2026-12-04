@@ -1,0 +1,9 @@
+torch>=2.0
+gymnasium>=1.0
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+# optional: rendering frames in the notebook
+pygame>=2.1
+# only needed to regenerate the notebook (scripts/build_notebook.py)
+nbformat>=5.9

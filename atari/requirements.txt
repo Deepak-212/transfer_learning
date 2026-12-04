@@ -1,0 +1,11 @@
+# Python 3.10-3.12 (ale-py needs >= 3.10; the CartPole .venv is Python 3.7 and cannot run this)
+stable-baselines3[extra]==2.9.2
+gymnasium==1.4.0
+ale-py==0.12.1          # Atari ROMs are bundled
+opencv-python>=4.8
+torch>=2.0
+tensorboard>=2.15
+pandas>=2.0
+matplotlib>=3.7
+numpy>=1.24
+psutil>=5.9             # CPU/RAM logging during the overnight run
